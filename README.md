@@ -7,17 +7,13 @@
 <p align="center">
   <strong>An AI health and fitness coach you can talk to.</strong><br>
   Log meals, workouts and mood by chatting, get calories from a photo of your plate,<br>
-  and follow your progress. The AI runs on our own GPU server, so your health data never goes to a third-party AI service.
+  and follow your progress. The AI ran on our own GPU server, so health data never went to a third-party AI service.
 </p>
 
 <p align="center">
-  <a href="https://pulsecoachapp.com/?lang=en">Website</a> ·
-  <a href="https://apps.apple.com/app/id6818819139">iOS app (App Store)</a> ·
+  <strong>Offline since December 2026</strong> (GPU server costs) ·
+  <a href="#demo">Demo video</a> ·
   <a href="README.tr.md">Türkçe</a>
-</p>
-
-<p align="center">
-  <a href="https://apps.apple.com/app/id6818819139"><img src="web/public/landing/badges/app-store-en.svg" alt="Download on the App Store" height="48"></a>
 </p>
 
 <p align="center">
@@ -57,6 +53,10 @@
 </table>
 
 ---
+
+## Demo
+
+https://github.com/user-attachments/assets/b7f2a9be-e199-43ed-9471-7816828aac13
 
 ## What it does
 
@@ -161,9 +161,9 @@ Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the request flow, data mod
 
 Health data is the most sensitive data an app can hold, so the architecture starts from that:
 
-- **No third-party AI.** The language and vision models run on our own server with Ollama. Messages and meal photos
+- **No third-party AI.** The language and vision models ran on our own server with Ollama. Messages and meal photos
   are not sent to OpenAI, Google or any other AI provider, and are never used to train models.
-- **Data stays in Turkey.** The database, models and backups live on servers in Turkey. Cloudflare is used only for DNS.
+- **Data stayed in Turkey.** The database, models and backups lived on servers in Turkey. Cloudflare is used only for DNS.
 - **No ads, no analytics SDKs, no server push.** Reminders are scheduled on the device and their text never contains health data.
 - **User control.** Download everything as JSON or delete the account permanently from the app.
 - **Compliance.** KVKK (Turkey's data protection law), plus a U.S. Consumer Health Data Privacy Policy for
@@ -234,13 +234,16 @@ Built from July to October 2026, in about 880 commits.
 | September | Sign in with Google and Apple, design language across every screen, mobile performance work, full project audit, PostgreSQL and a separate worker, CI, streaming chat, real-model evaluations, calorie recommendation |
 | October | KVKK texts and hosting in Turkey, landing page, web and mobile parity, launch on a GPU server, App Store submission, U.S. health data compliance |
 | November | iOS app 1.0 released on the App Store |
+| December | Taken offline because of GPU server costs |
 
 ## Status
 
-PulseCoach went live on 19 October 2026: the web app runs at [pulsecoachapp.com](https://pulsecoachapp.com/?lang=en)
-and version 1.0 of the iOS app has been [on the App Store](https://apps.apple.com/app/id6818819139) since
-5 November 2026 (Turkey and the United States). It is free with no in-app purchases. A daily message limit keeps the
-shared GPU fair for everyone.
+PulseCoach went live on 19 October 2026. The web app ran at pulsecoachapp.com, and version 1.0 of the iOS app was
+on the App Store from 5 November 2026 (Turkey and the United States). It was free with no in-app purchases, and a daily
+message limit kept the shared GPU fair for everyone.
+
+In December 2026 it was taken offline because the GPU server costs were too high for a free app. The code,
+documentation and evaluation results stay in this repository, and the [demo video](#demo) shows the app in use.
 
 ## Disclaimer
 
