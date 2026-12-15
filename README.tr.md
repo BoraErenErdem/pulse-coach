@@ -7,17 +7,13 @@
 <p align="center">
   <strong>Konuşarak kullanılan yapay zeka destekli sağlık ve fitness koçu.</strong><br>
   Öğününü, antrenmanını ve ruh halini sohbetle kaydet, tabağının fotoğrafından kaloriyi öğren,<br>
-  ilerlemeni takip et. Yapay zeka kendi GPU sunucumuzda çalışır, sağlık verilerin üçüncü taraf yapay zeka hizmetlerine gitmez.
+  ilerlemeni takip et. Yapay zeka kendi GPU sunucumuzda çalışıyordu; sağlık verileri üçüncü taraf yapay zeka hizmetlerine gitmedi.
 </p>
 
 <p align="center">
-  <a href="https://pulsecoachapp.com">Web sitesi</a> ·
-  <a href="https://apps.apple.com/app/id6818819139">iOS uygulaması (App Store)</a> ·
+  <strong>Aralık 2026'dan beri yayında değil</strong> (GPU sunucu maliyetleri) ·
+  <a href="#demo">Tanıtım videosu</a> ·
   <a href="README.md">English</a>
-</p>
-
-<p align="center">
-  <a href="https://apps.apple.com/app/id6818819139"><img src="web/public/landing/badges/app-store-tr.svg" alt="App Store'dan İndirin" height="48"></a>
 </p>
 
 <p align="center">
@@ -59,6 +55,10 @@
 > Ayrıntılı teknik belgeler (`docs/`) İngilizcedir. Bu sayfa projenin Türkçe özetidir.
 
 ---
+
+## Demo
+
+https://github.com/user-attachments/assets/b7f2a9be-e199-43ed-9471-7816828aac13
 
 ## Ne yapar?
 
@@ -163,9 +163,9 @@ flowchart TB
 
 Sağlık verisi bir uygulamanın tutabileceği en hassas veridir. Bu yüzden mimari buradan başlar:
 
-- **Üçüncü taraf yapay zeka yok.** Dil ve görüntü modelleri Ollama ile kendi sunucumuzda çalışır. Mesajlar ve yemek
+- **Üçüncü taraf yapay zeka yok.** Dil ve görüntü modelleri Ollama ile kendi sunucumuzda çalışıyordu. Mesajlar ve yemek
   fotoğrafları OpenAI, Google ya da başka bir yapay zeka sağlayıcısına gitmez, model eğitiminde kullanılmaz.
-- **Veri Türkiye'de kalır.** Veritabanı, modeller ve yedekler Türkiye'deki sunuculardadır. Cloudflare yalnızca DNS için
+- **Veri Türkiye'de kaldı.** Veritabanı, modeller ve yedekler Türkiye'deki sunuculardaydı. Cloudflare yalnızca DNS için
   kullanılır.
 - **Reklam yok, analitik SDK'sı yok, sunucudan bildirim yok.** Hatırlatmalar cihazda zamanlanır ve metinlerinde sağlık
   verisi bulunmaz.
@@ -238,13 +238,16 @@ Temmuz-Ekim 2026 arasında, yaklaşık 880 commit ile geliştirildi.
 | Eylül | Google ve Apple ile giriş, her ekranda ortak tasarım dili, mobil performans çalışması, tüm proje denetimi, PostgreSQL ve ayrı worker, CI, akışlı sohbet, gerçek modelle değerlendirmeler, kalori önerisi |
 | Ekim | KVKK metinleri ve Türkiye'de barındırma, tanıtım sayfası, web ve mobil eşitliği, GPU sunucusunda yayın, App Store'a gönderim, ABD sağlık verisi uyumu |
 | Kasım | iOS uygulamasının 1.0 sürümü App Store'da yayında |
+| Aralık | GPU sunucu maliyetleri nedeniyle yayından kaldırıldı |
 
 ## Durum
 
-PulseCoach 19 Ekim 2026'da yayına girdi. Web uygulaması [pulsecoachapp.com](https://pulsecoachapp.com) adresinde
-çalışıyor. iOS uygulamasının 1.0 sürümü 5 Kasım 2026'dan beri
-[App Store'da](https://apps.apple.com/app/id6818819139) (Türkiye ve ABD). Uygulama ücretsizdir, uygulama içi satın alma
-yoktur. Günlük mesaj sınırı, paylaşılan GPU'nun herkese adil dağılmasını sağlar.
+PulseCoach 19 Ekim 2026'da yayına girdi. Web uygulaması pulsecoachapp.com adresinde çalıştı, iOS uygulamasının
+1.0 sürümü 5 Kasım 2026'dan itibaren App Store'daydı (Türkiye ve ABD). Uygulama ücretsizdi, uygulama içi satın alma
+yoktu ve günlük mesaj sınırı paylaşılan GPU'nun herkese adil dağılmasını sağlıyordu.
+
+Aralık 2026'da, GPU sunucu maliyetleri ücretsiz bir uygulama için fazla yüksek olduğundan yayından kaldırıldı. Kod,
+belgeler ve değerlendirme sonuçları bu repoda duruyor; [tanıtım videosu](#demo) uygulamayı kullanımda gösteriyor.
 
 ## Sorumluluk reddi
 
